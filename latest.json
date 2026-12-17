@@ -1,1 +1,1 @@
-{"versionCode": 1007, "versionName": "2.0.0-rc6", "apkUrl": "https://github.com/jkvacala-maker/bikeridehud-releases/releases/download/v2.0.0-rc6/bikeridehud.apk", "notes": "v2.0.0-rc6: rider names are retried until they arrive (no more 'Rider 1234567')"}
+{"versionCode": 1008, "versionName": "2.0.0-rc7", "apkUrl": "https://github.com/jkvacala-maker/bikeridehud-releases/releases/download/v2.0.0-rc7/bikeridehud.apk", "notes": "v2.0.0-rc7: workout target watts and zone bar no longer jump (FTP only from your own profile)"}
